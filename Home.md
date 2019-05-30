@@ -7,3 +7,7 @@ GymAdmin je aplikacija koja olakšava vođenje poslovanja u teretani. Svrha apli
 
 ## Sadržaj
 
+[1. Projektna dokumentacija](https://github.com/dkolbas13/gymAdmin/wiki/Projektna-dokumentacija)
+
+[2. Tehnička dokumentacija](https://github.com/foivz/dkolbas13/gymAdmin/Tehni%C4%8Dka-dokumentacija)
+
